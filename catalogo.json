@@ -152,7 +152,7 @@
         },
         "Turquesa capri": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": false
         }
@@ -477,7 +477,7 @@
       ],
       "stock": {
         "Pistacho borde blanco hueso": {
-          "85": false,
+          "85": true,
           "90": false,
           "95": true,
           "100": true
@@ -792,7 +792,8 @@
           "100": true
         }
       },
-      "alias": "faro-querandi"
+      "alias": "faro-querandi",
+      "ultimas": true
     },
     {
       "id": "la-caleta",
@@ -849,8 +850,8 @@
         "Lila": {
           "85": true,
           "90": true,
-          "95": false,
-          "100": false
+          "95": true,
+          "100": true
         },
         "Pistacho": {
           "85": true,
@@ -935,7 +936,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Negro": {
           "85": true,
@@ -1878,7 +1879,7 @@
         "Rosa chicle": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Verde paraiso": {
@@ -2205,7 +2206,7 @@
         },
         "Negro": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": true
         },
@@ -2525,7 +2526,7 @@
         "Coral": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Verde militar": {
@@ -2578,7 +2579,7 @@
       ],
       "stock": {
         "Capuccino / Ivory": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": false
@@ -2602,9 +2603,9 @@
           "100": true
         },
         "Ivory / Negro": {
-          "85": false,
+          "85": true,
           "90": false,
-          "95": false,
+          "95": true,
           "100": false
         }
       },
@@ -2655,7 +2656,7 @@
         },
         "Durazno": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         }
@@ -2758,8 +2759,8 @@
         "Negro": {
           "85": true,
           "90": false,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Chocolate": {
           "85": true,
@@ -2837,7 +2838,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         }
       }
     },
@@ -2981,7 +2982,7 @@
           "85": false,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Lila": {
           "85": true,
@@ -3015,12 +3016,12 @@
         },
         "Marron coco / Capuchino": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Capuchino": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -3247,7 +3248,7 @@
         "Negro": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Lila tulipan": {
