@@ -71,7 +71,7 @@
         "Salmon borde terracota": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Celeste borde azul fluor": {
@@ -141,7 +141,7 @@
         "Marron coco": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Celeste hielo": {
@@ -194,13 +194,13 @@
         "Negro": {
           "85": true,
           "90": false,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Verde aceituna": {
           "85": true,
           "90": false,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Durazno": {
@@ -724,8 +724,8 @@
         "Turquesa capri": {
           "85": true,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Frutilla": {
           "85": true,
@@ -929,7 +929,7 @@
         "Verde baltico": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Verde militar": {
@@ -940,7 +940,7 @@
         },
         "Negro": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         }
@@ -1124,8 +1124,8 @@
       "stock": {
         "Negro": {
           "85": true,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": false
         },
         "Marron coco": {
@@ -1137,13 +1137,14 @@
         "Chocolate": {
           "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         }
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "los-pocitos"
+      "alias": "los-pocitos",
+      "ultimas": true
     },
     {
       "id": "293153494",
@@ -1325,10 +1326,10 @@
           "100": true
         },
         "Azul francia": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": true,
-          "100": true
+          "100": false
         },
         "Verde militar": {
           "85": true,
@@ -1363,7 +1364,7 @@
         "Vino": {
           "85": false,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Rosa fluor": {
@@ -1432,7 +1433,7 @@
           "100": true
         },
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
@@ -1532,7 +1533,7 @@
         "Azul francia": {
           "85": true,
           "90": false,
-          "95": false,
+          "95": true,
           "100": true
         },
         "Verde militar": {
@@ -1619,7 +1620,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Champagne": {
           "85": true,
@@ -1646,9 +1647,9 @@
           "100": false
         },
         "Obispo imperial": {
-          "85": true,
+          "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         }
       },
@@ -1874,7 +1875,7 @@
           "85": false,
           "90": true,
           "95": false,
-          "100": true
+          "100": false
         },
         "Rosa chicle": {
           "85": true,
@@ -1956,8 +1957,8 @@
         },
         "Verde aceituna": {
           "85": true,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": true
         },
         "Violeta": {
@@ -2110,7 +2111,7 @@
         "Negro": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Celeste": {
@@ -2375,12 +2376,12 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Negro": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         }
       }
@@ -2538,11 +2539,12 @@
         "Celeste": {
           "85": true,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         }
       },
-      "alias": "punta-alta"
+      "alias": "punta-alta",
+      "ultimas": true
     },
     {
       "id": "punta-hermengo",
@@ -2581,14 +2583,14 @@
         "Capuccino / Ivory": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde báltico / Ivory": {
           "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Ivory / Chocolate": {
           "85": false,
@@ -2603,15 +2605,16 @@
           "100": true
         },
         "Ivory / Negro": {
-          "85": true,
+          "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         }
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "punta-hermengo"
+      "alias": "punta-hermengo",
+      "ultimas": true
     },
     {
       "id": "308454830",
@@ -2649,7 +2652,7 @@
           "100": false
         },
         "Verde aceituna": {
-          "85": false,
+          "85": true,
           "90": false,
           "95": false,
           "100": false
@@ -2757,16 +2760,16 @@
       ],
       "stock": {
         "Negro": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": false,
           "100": false
         },
         "Chocolate": {
-          "85": true,
+          "85": false,
           "90": false,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Vison": {
           "85": false,
@@ -2835,12 +2838,13 @@
           "100": true
         },
         "Negro-Blanco": {
-          "85": true,
+          "85": false,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         }
-      }
+      },
+      "ultimas": true
     },
     {
       "id": "290040486",
@@ -2975,41 +2979,41 @@
         "Verde Oliva": {
           "85": true,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Ivory": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
         "Lila": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Verde militar": {
           "85": true,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": true
         },
         "Blanco": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
         },
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Verde báltico": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -3017,13 +3021,13 @@
         "Marron coco / Capuchino": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Capuchino": {
-          "85": true,
-          "90": true,
-          "95": true,
+          "85": false,
+          "90": false,
+          "95": false,
           "100": true
         }
       },
@@ -3128,7 +3132,7 @@
         "Negro": {
           "85": true,
           "90": true,
-          "95": false,
+          "95": true,
           "100": true
         },
         "Lila": {
@@ -3472,7 +3476,7 @@
           "100": true
         },
         "Chocolate / Crema": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
