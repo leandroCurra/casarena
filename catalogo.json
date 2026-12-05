@@ -776,7 +776,7 @@
         "Fucsia": {
           "85": true,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde lima": {
@@ -868,7 +868,7 @@
         "Blanco hueso": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Blanco": {
@@ -935,14 +935,14 @@
         "Verde militar": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Negro": {
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         }
       },
       "nuevo": true,
@@ -1084,7 +1084,7 @@
           "100": false
         },
         "Chocolate": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": true,
           "100": true
@@ -1143,7 +1143,8 @@
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "los-pocitos"
+      "alias": "los-pocitos",
+      "ultimas": true
     },
     {
       "id": "293153494",
@@ -1345,24 +1346,24 @@
         "Bicolor ( azul francia / azul electrico)": {
           "85": false,
           "90": true,
-          "95": false,
+          "95": true,
           "100": false
         },
         "Bicolor (azul electrico / azul marino)": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
         "Aqua": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
         },
         "Vino": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": false
         },
@@ -1429,7 +1430,7 @@
           "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Negro": {
           "85": false,
@@ -1619,7 +1620,7 @@
           "85": false,
           "90": false,
           "95": false,
-          "100": true
+          "100": false
         },
         "Champagne": {
           "85": true,
@@ -1636,20 +1637,20 @@
         "Verde mineral": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Azul hierro": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": false,
-          "100": true
+          "100": false
         },
         "Obispo imperial": {
           "85": true,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         }
       },
       "alias": "mar-del-plata"
@@ -1744,7 +1745,7 @@
           "100": true
         },
         "Obispo imperial": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": false,
           "100": false
@@ -1880,7 +1881,7 @@
           "85": true,
           "90": true,
           "95": false,
-          "100": true
+          "100": false
         },
         "Verde paraiso": {
           "85": true,
@@ -1968,13 +1969,13 @@
         },
         "Rosa bb": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
         "Negro": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": false
         },
@@ -2519,31 +2520,30 @@
       "stock": {
         "Negro": {
           "85": true,
-          "90": false,
-          "95": false,
-          "100": false
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Coral": {
           "85": true,
-          "90": false,
-          "95": false,
-          "100": false
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Verde militar": {
           "85": true,
           "90": true,
-          "95": false,
-          "100": false
+          "95": true,
+          "100": true
         },
         "Celeste": {
           "85": true,
           "90": true,
-          "95": false,
-          "100": false
+          "95": true,
+          "100": true
         }
       },
-      "alias": "punta-alta",
-      "ultimas": true
+      "alias": "punta-alta"
     },
     {
       "id": "punta-hermengo",
@@ -2588,7 +2588,7 @@
         "Verde báltico / Ivory": {
           "85": false,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Ivory / Chocolate": {
@@ -2598,7 +2598,7 @@
           "100": false
         },
         "Celeste / Ivory": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -2612,8 +2612,7 @@
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "punta-hermengo",
-      "ultimas": true
+      "alias": "punta-hermengo"
     },
     {
       "id": "308454830",
