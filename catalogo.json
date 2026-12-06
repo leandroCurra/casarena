@@ -706,7 +706,7 @@
         "Marron coco": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Durazno": {
@@ -1067,7 +1067,7 @@
         },
         "Verde esmeralda": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -1143,8 +1143,7 @@
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "los-pocitos",
-      "ultimas": true
+      "alias": "los-pocitos"
     },
     {
       "id": "293153494",
@@ -1310,7 +1309,7 @@
         "Nude": {
           "85": true,
           "90": false,
-          "95": false,
+          "95": true,
           "100": true
         },
         "Rosa": {
@@ -1328,8 +1327,8 @@
         "Azul francia": {
           "85": false,
           "90": false,
-          "95": false,
-          "100": false
+          "95": true,
+          "100": true
         },
         "Verde militar": {
           "85": true,
@@ -1351,12 +1350,12 @@
         },
         "Bicolor (azul electrico / azul marino)": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Aqua": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -1618,8 +1617,8 @@
       "stock": {
         "Negro": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Champagne": {
@@ -1631,7 +1630,7 @@
         "Rosa humo": {
           "85": true,
           "90": true,
-          "95": false,
+          "95": true,
           "100": true
         },
         "Verde mineral": {
@@ -1642,14 +1641,14 @@
         },
         "Azul hierro": {
           "85": false,
-          "90": false,
+          "90": true,
           "95": false,
           "100": false
         },
         "Obispo imperial": {
           "85": true,
           "90": true,
-          "95": false,
+          "95": true,
           "100": false
         }
       },
@@ -1728,7 +1727,7 @@
         },
         "Azul hierro": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
@@ -1740,13 +1739,13 @@
         },
         "Vison cemento": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Obispo imperial": {
-          "85": false,
-          "90": false,
+          "85": true,
+          "90": true,
           "95": false,
           "100": false
         }
@@ -1878,7 +1877,7 @@
           "100": false
         },
         "Rosa chicle": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": false,
           "100": false
@@ -1969,15 +1968,15 @@
         },
         "Rosa bb": {
           "85": false,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Negro": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Aqua": {
           "85": false,
@@ -2022,7 +2021,7 @@
           "100": true
         },
         "Chocolate": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -2112,17 +2111,17 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Celeste": {
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Terracota": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": false,
           "100": false
         },
@@ -2382,7 +2381,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         }
       }
     },
@@ -2587,7 +2586,7 @@
         },
         "Verde báltico / Ivory": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -2601,7 +2600,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Ivory / Negro": {
           "85": false,
@@ -2909,7 +2908,7 @@
         "Aqua": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Celeste": {
@@ -3001,7 +3000,7 @@
           "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Negro": {
           "85": true,
@@ -3268,7 +3267,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         }
       },
       "alias": "santa-teresita"
@@ -3450,20 +3449,20 @@
         },
         "Camel / Crema": {
           "85": true,
-          "90": false,
-          "95": false,
-          "100": false
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Azul francia / Celeste bb": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
         },
         "Chocolate / Negro": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": true
         },
         "Camel / Negro": {
