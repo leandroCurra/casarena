@@ -923,7 +923,7 @@
         "Chocolate": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde baltico": {
@@ -1310,17 +1310,17 @@
         "Nude": {
           "85": false,
           "90": false,
-          "95": false,
+          "95": true,
           "100": true
         },
         "Rosa": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Durazno": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -1345,8 +1345,8 @@
         },
         "Bicolor ( azul francia / azul electrico)": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Bicolor (azul electrico / azul marino)": {
@@ -1357,7 +1357,7 @@
         },
         "Aqua": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
@@ -1375,7 +1375,7 @@
         },
         "Chocolate": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         }
@@ -1618,8 +1618,8 @@
       "stock": {
         "Negro": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Champagne": {
@@ -1630,31 +1630,30 @@
         },
         "Rosa humo": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Verde mineral": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Azul hierro": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Obispo imperial": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         }
       },
-      "alias": "mar-del-plata",
-      "ultimas": true
+      "alias": "mar-del-plata"
     },
     {
       "id": "new-4738",
@@ -1964,7 +1963,7 @@
         },
         "Violeta": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -2023,9 +2022,9 @@
           "100": true
         },
         "Chocolate": {
-          "85": false,
-          "90": false,
-          "95": false,
+          "85": true,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Blanco": {
@@ -2307,7 +2306,7 @@
         },
         "Negro": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": false
         },
@@ -2385,7 +2384,8 @@
           "95": false,
           "100": false
         }
-      }
+      },
+      "ultimas": true
     },
     {
       "id": "playa-serena",
@@ -2588,9 +2588,9 @@
         },
         "Verde báltico / Ivory": {
           "85": true,
-          "90": true,
-          "95": true,
-          "100": true
+          "90": false,
+          "95": false,
+          "100": false
         },
         "Ivory / Chocolate": {
           "85": false,
@@ -2984,8 +2984,8 @@
         },
         "Ivory": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Lila": {
@@ -3002,7 +3002,7 @@
         },
         "Blanco": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": false
         },
@@ -3020,14 +3020,14 @@
         },
         "Marron coco / Capuchino": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Capuchino": {
           "85": false,
           "90": true,
-          "95": false,
+          "95": true,
           "100": false
         }
       },
@@ -3448,14 +3448,14 @@
         },
         "Fucsia / Rosa bebe": {
           "85": false,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
         "Camel / Crema": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": true
         },
         "Azul francia / Celeste bb": {
@@ -3466,19 +3466,19 @@
         },
         "Chocolate / Negro": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Camel / Negro": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": false,
           "100": true
         },
         "Chocolate / Crema": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
@@ -3669,8 +3669,8 @@
       "stock": {
         "Surtido": {
           "85": true,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": true
         }
       },
