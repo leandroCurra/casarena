@@ -295,7 +295,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Verde pistacho / Ivory": {
           "85": true,
@@ -711,7 +711,7 @@
         },
         "Durazno": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -729,7 +729,7 @@
         },
         "Frutilla": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         }
@@ -1055,7 +1055,7 @@
         },
         "Golden kiwi": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -1143,7 +1143,8 @@
       },
       "nuevo": true,
       "nuevoHasta": "2026-11-17",
-      "alias": "los-pocitos"
+      "alias": "los-pocitos",
+      "ultimas": true
     },
     {
       "id": "293153494",
@@ -1362,7 +1363,7 @@
         },
         "Vino": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -1637,7 +1638,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Azul hierro": {
           "85": false,
@@ -1862,12 +1863,12 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Lila tulipan": {
           "85": true,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Naranja": {
@@ -2294,7 +2295,7 @@
         "Amarillo": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         },
         "Blanco": {
@@ -2383,8 +2384,7 @@
           "95": true,
           "100": true
         }
-      },
-      "ultimas": true
+      }
     },
     {
       "id": "playa-serena",
@@ -2438,7 +2438,7 @@
           "85": true,
           "90": true,
           "95": false,
-          "100": true
+          "100": false
         },
         "Lila": {
           "85": true,
@@ -2521,8 +2521,8 @@
         "Negro": {
           "85": true,
           "90": true,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Coral": {
           "85": true,
@@ -2587,9 +2587,9 @@
         },
         "Verde báltico / Ivory": {
           "85": false,
-          "90": true,
-          "95": true,
-          "100": true
+          "90": false,
+          "95": false,
+          "100": false
         },
         "Ivory / Chocolate": {
           "85": false,
@@ -2762,7 +2762,7 @@
           "85": false,
           "90": false,
           "95": true,
-          "100": true
+          "100": false
         },
         "Chocolate": {
           "85": true,
@@ -2838,8 +2838,8 @@
         },
         "Negro-Blanco": {
           "85": false,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": true
         }
       },
@@ -2994,9 +2994,9 @@
           "100": true
         },
         "Verde militar": {
-          "85": true,
-          "90": true,
-          "95": true,
+          "85": false,
+          "90": false,
+          "95": false,
           "100": true
         },
         "Blanco": {
@@ -3006,16 +3006,16 @@
           "100": true
         },
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Verde báltico": {
-          "85": true,
-          "90": true,
-          "95": true,
-          "100": true
+          "85": false,
+          "90": false,
+          "95": false,
+          "100": false
         },
         "Marron coco / Capuchino": {
           "85": false,
@@ -3030,7 +3030,8 @@
           "100": true
         }
       },
-      "alias": "san-bernardo"
+      "alias": "san-bernardo",
+      "ultimas": true
     },
     {
       "id": "new-8085",
@@ -3440,14 +3441,14 @@
       ],
       "stock": {
         "Lila / Blanco": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
         },
         "Fucsia / Rosa bebe": {
-          "85": true,
-          "90": true,
+          "85": false,
+          "90": false,
           "95": false,
           "100": true
         },
@@ -3503,7 +3504,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         }
       },
       "alias": "villa-gesell-norte"
