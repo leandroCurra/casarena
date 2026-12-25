@@ -2324,7 +2324,7 @@
         },
         "Rosa chicle": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -2763,7 +2763,7 @@
           "85": true,
           "90": false,
           "95": true,
-          "100": true
+          "100": false
         },
         "Chocolate": {
           "85": true,
