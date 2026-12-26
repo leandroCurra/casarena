@@ -194,7 +194,7 @@
         "Negro": {
           "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde aceituna": {
@@ -477,7 +477,7 @@
       ],
       "stock": {
         "Pistacho borde blanco hueso": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": true,
           "100": false
@@ -500,7 +500,8 @@
           "95": false,
           "100": false
         }
-      }
+      },
+      "ultimas": true
     },
     {
       "id": "285805785",
@@ -698,7 +699,7 @@
           "100": true
         },
         "Chocolate": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": false,
           "100": true
@@ -845,19 +846,19 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Lila": {
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Pistacho": {
           "85": true,
-          "90": false,
-          "95": false,
-          "100": false
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Naranja": {
           "85": true,
@@ -874,12 +875,12 @@
         "Blanco": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde militar": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": false,
           "100": false
         }
@@ -1126,7 +1127,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Marron coco": {
           "85": false,
@@ -1427,7 +1428,7 @@
       ],
       "stock": {
         "Turquesa": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
@@ -1460,10 +1461,10 @@
           "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Capuchino": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
@@ -1617,7 +1618,7 @@
       ],
       "stock": {
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": false
@@ -1880,7 +1881,7 @@
         "Rosa chicle": {
           "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Verde paraiso": {
@@ -2587,7 +2588,7 @@
           "100": false
         },
         "Verde báltico / Ivory": {
-          "85": true,
+          "85": false,
           "90": false,
           "95": false,
           "100": false
@@ -2762,13 +2763,13 @@
         "Negro": {
           "85": true,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Chocolate": {
-          "85": true,
+          "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Vison": {
@@ -2995,7 +2996,7 @@
           "100": false
         },
         "Verde militar": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
           "100": true
@@ -3026,7 +3027,7 @@
         },
         "Capuchino": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         }
@@ -3543,7 +3544,7 @@
         "Surtido": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         }
       },
