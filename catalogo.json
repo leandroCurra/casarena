@@ -46,9 +46,9 @@
       "stock": {
         "Negro borde blanco": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Lila borde violeta": {
           "85": true,
@@ -82,7 +82,7 @@
         },
         "Celeste borde lavanda": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -480,7 +480,7 @@
           "85": false,
           "90": false,
           "95": true,
-          "100": false
+          "100": true
         },
         "Lila borde blanco hueso": {
           "85": true,
@@ -693,14 +693,14 @@
       ],
       "stock": {
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Chocolate": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": false,
           "100": true
         },
@@ -880,7 +880,7 @@
         },
         "Verde militar": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         }
@@ -929,7 +929,7 @@
         },
         "Verde baltico": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -1127,7 +1127,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Marron coco": {
           "85": false,
@@ -1346,8 +1346,8 @@
         },
         "Bicolor ( azul francia / azul electrico)": {
           "85": false,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": false
         },
         "Bicolor (azul electrico / azul marino)": {
@@ -1365,8 +1365,8 @@
         "Vino": {
           "85": false,
           "90": false,
-          "95": true,
-          "100": true
+          "95": false,
+          "100": false
         },
         "Rosa fluor": {
           "85": true,
@@ -1434,14 +1434,14 @@
           "100": true
         },
         "Negro": {
-          "85": true,
+          "85": false,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Verde báltico": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -1633,7 +1633,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Verde mineral": {
           "85": true,
@@ -1643,14 +1643,14 @@
         },
         "Azul hierro": {
           "85": false,
-          "90": false,
-          "95": false,
+          "90": true,
+          "95": true,
           "100": false
         },
         "Obispo imperial": {
           "85": false,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         }
       },
@@ -1965,12 +1965,12 @@
         "Violeta": {
           "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Rosa bb": {
           "85": false,
-          "90": true,
+          "90": false,
           "95": true,
           "100": true
         },
@@ -2024,8 +2024,8 @@
         },
         "Chocolate": {
           "85": true,
-          "90": true,
-          "95": true,
+          "90": false,
+          "95": false,
           "100": false
         },
         "Blanco": {
@@ -2095,7 +2095,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Coral": {
           "85": true,
@@ -2474,7 +2474,7 @@
         },
         "Marron": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -2536,7 +2536,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Celeste": {
           "85": true,
@@ -2603,7 +2603,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Ivory / Negro": {
           "85": false,
@@ -2762,15 +2762,15 @@
       "stock": {
         "Negro": {
           "85": true,
-          "90": false,
-          "95": false,
-          "100": false
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Chocolate": {
-          "85": false,
-          "90": false,
-          "95": false,
-          "100": false
+          "85": true,
+          "90": true,
+          "95": true,
+          "100": true
         },
         "Vison": {
           "85": false,
@@ -2780,7 +2780,7 @@
         },
         "Blanco": {
           "85": true,
-          "90": false,
+          "90": true,
           "95": true,
           "100": true
         },
@@ -2842,7 +2842,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         }
       },
       "ultimas": true
@@ -2984,27 +2984,27 @@
           "100": true
         },
         "Ivory": {
-          "85": false,
-          "90": false,
-          "95": true,
-          "100": false
-        },
-        "Lila": {
           "85": true,
           "90": true,
           "95": true,
           "100": false
         },
-        "Verde militar": {
+        "Lila": {
           "85": false,
           "90": true,
           "95": true,
           "100": true
         },
-        "Blanco": {
-          "85": false,
-          "90": false,
+        "Verde militar": {
+          "85": true,
+          "90": true,
           "95": true,
+          "100": true
+        },
+        "Blanco": {
+          "85": true,
+          "90": false,
+          "95": false,
           "100": false
         },
         "Negro": {
@@ -3441,13 +3441,13 @@
       ],
       "stock": {
         "Lila / Blanco": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
         },
         "Fucsia / Rosa bebe": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
           "100": true
@@ -3468,13 +3468,13 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         },
         "Camel / Negro": {
           "85": true,
           "90": true,
           "95": false,
-          "100": false
+          "100": true
         },
         "Chocolate / Crema": {
           "85": true,
@@ -3483,8 +3483,8 @@
           "100": true
         },
         "Blanco / Blanco": {
-          "85": false,
-          "90": false,
+          "85": true,
+          "90": true,
           "95": false,
           "100": false
         },
@@ -3501,10 +3501,10 @@
           "100": true
         },
         "Ivory / Blanco": {
-          "85": false,
+          "85": true,
           "90": true,
           "95": true,
-          "100": false
+          "100": true
         }
       },
       "alias": "villa-gesell-norte"
