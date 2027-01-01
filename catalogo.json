@@ -54,7 +54,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Violeta borde lila": {
           "85": true,
@@ -66,7 +66,7 @@
           "85": true,
           "90": true,
           "95": true,
-          "100": true
+          "100": false
         },
         "Salmon borde terracota": {
           "85": true,
@@ -281,7 +281,7 @@
         },
         "Ivory / Chocolate": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": true
         },
@@ -1138,7 +1138,7 @@
         "Chocolate": {
           "85": false,
           "90": false,
-          "95": true,
+          "95": false,
           "100": true
         }
       },
@@ -2444,7 +2444,7 @@
         "Lila": {
           "85": true,
           "90": true,
-          "95": true,
+          "95": false,
           "100": false
         },
         "Negro": {
@@ -2600,7 +2600,7 @@
         },
         "Celeste / Ivory": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": true
         },
@@ -3252,7 +3252,7 @@
       "stock": {
         "Negro": {
           "85": true,
-          "90": true,
+          "90": false,
           "95": false,
           "100": false
         },
@@ -3669,7 +3669,7 @@
         "Surtido": {
           "85": false,
           "90": true,
-          "95": true,
+          "95": false,
           "100": true
         }
       },
